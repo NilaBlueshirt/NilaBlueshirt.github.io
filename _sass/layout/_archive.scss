@@ -27,6 +27,14 @@
   }
 }
 
+/* no sidebar: let the content use the full width of #main */
+.archive--full {
+  @include breakpoint($large) {
+    @include full();
+    padding-left: 0;
+  }
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;
